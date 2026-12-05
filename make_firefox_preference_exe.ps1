@@ -1,4 +1,4 @@
-pip install pyinstaller
+python -m pip install pyinstaller
 cd  C:\Users\Public\Documents
 @'
 # -*- coding: utf-8 -*-
