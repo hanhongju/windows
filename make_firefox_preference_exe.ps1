@@ -1,5 +1,5 @@
 cd  C:\Users\hj\Documents
-python -m pip install pyinstaller-6.22.3-py3-none-win_amd64.whl
+python -m pip install .\pyinstaller-6.22.3-py3-none-win_amd64.whl
 @'
 # -*- coding: utf-8 -*-
 import os, shutil
@@ -19,7 +19,7 @@ f.close()
 print("策略写入完成，重启Firefox访问 about:policies 查看")
 input("按回车退出...")
 '@   |   Out-File   -FilePath   "firefox_policy_need_admin.py" -Encoding utf8
-python -m pyinstaller -F -c firefox_policy_need_admin.py
+python -m PyInstaller -F -c firefox_policy_need_admin.py
 
 
 
