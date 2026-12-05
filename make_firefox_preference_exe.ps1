@@ -24,4 +24,4 @@ python -m PyInstaller -F -c firefox_policy_need_admin.py
 
 
 
-# 使用python在桌面上创建一个exe文件，用来修改Firefox的配置文件
+# 使用python在C:\Users\hj\Documents\dist创建一个exe文件，用来修改Firefox的配置文件
