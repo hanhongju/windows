@@ -1,5 +1,5 @@
 cd  C:\Users\hj\Documents
-python -m pip install .\pyinstaller-6.22.3-py3-none-win_amd64.whl
+python -m pip install pyinstaller-6.22.3-py3-none-win_amd64.whl
 @'
 # -*- coding: utf-8 -*-
 import os, shutil
