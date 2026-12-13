@@ -4,7 +4,7 @@ New-Item       -Path "C:\Program Files\Mozilla Firefox\"                  -ItemT
 New-Item       -Path "C:\Program Files\Mozilla Firefox\distribution\"     -ItemType File          -Name      "policies.json"
 @'
 {"policies": {"Preferences": {"browser.tabs.groups.enabled": false
-                             ,"browser.tabs.loadBookmarksInTabs": true
+                             ,"browser.tabs.loadUILinkInTab": true
                              ,"browser.tabs.insertAfterCurrent": true
                            }
              }
