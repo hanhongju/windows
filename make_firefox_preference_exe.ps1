@@ -1,6 +1,9 @@
-cd  C:\Users\hj\Documents
-python -m ensurepip --upgrade
-python -m pip install pyinstaller-6.22.3-py3-none-win_amd64.whl
+New-Item -ItemType Directory -Force -Path "C:\Users\hj\Documents\pyinstaller"
+cd "C:\Users\hj\Documents\pyinstaller"
+# python -m pip download pyinstaller -d .\
+python -m pip install pyinstaller --no-index --find-links=.
+# python -m pip uninstall -y altgraph packaging pefile pyinstaller-hooks-contrib pywin32_ctypes setuptools pyinstaller
+python -m pip show pyinstaller
 @'
 # -*- coding: utf-8 -*-
 import os, shutil
